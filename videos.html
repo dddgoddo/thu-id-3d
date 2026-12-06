@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230D69AC'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Arial' font-weight='bold' text-anchor='middle' fill='%23F5CD30'%3EID%3C/text%3E%3C/svg%3E"
+    />
+    <title>影片區｜東海大學工設系館 3D（THU ID）</title>
+    <script type="module" crossorigin src="./assets/videos-BSV1Xwcf.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+    <link rel="stylesheet" crossorigin href="./assets/videos-ClBIjX7z.css">
+  </head>
+  <body>
+    <header class="videos-header">
+      <div class="videos-header-inner">
+        <div class="brand-group">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <a class="brand-name" href="./index.html">東海大學工設系館 3D</a>
+          <span class="section-pill">🎬 影片區</span>
+        </div>
+
+        <nav class="header-actions" aria-label="頁面導覽">
+          <a id="channel-link" class="nav-btn" href="https://www.youtube.com/@dddgoddo" target="_blank" rel="noopener noreferrer">
+            ▶ YouTube @dddgoddo
+          </a>
+          <a class="nav-btn primary" href="./index.html">
+            ← 回到 3D 系館
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="videos-main">
+      <section class="hero-banner" aria-labelledby="videos-heading">
+        <div>
+          <span class="hero-kicker">THU ID 3D × REELS &amp; SHORTS</span>
+          <h1 id="videos-heading" class="hero-title">東海工設 3D 短片特輯</h1>
+          <p class="hero-subtitle">
+            在 3D 工設系館裡發生的爆肝日常、評圖迷因與系館故事，全部收錄在這裡。點擊卡片即可直接播放。
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="影片分類篩選">
+          <button class="filter-btn" type="button" data-category="all" aria-pressed="true">全部</button>
+          <button class="filter-btn" type="button" data-category="shorts" aria-pressed="false">Shorts</button>
+          <button class="filter-btn" type="button" data-category="zh" aria-pressed="false">中文版</button>
+          <button class="filter-btn" type="button" data-category="en" aria-pressed="false">英文版</button>
+        </div>
+      </section>
+
+      <section id="video-grid" class="video-grid" aria-label="影片列表"></section>
+    </main>
+
+    <dialog id="player-dialog" class="player-dialog" aria-labelledby="player-title">
+      <div class="player-header">
+        <h2 id="player-title" class="player-title">影片播放</h2>
+        <button id="player-close-btn" class="player-close-btn" type="button" aria-label="關閉播放器">✕</button>
+      </div>
+      <div class="player-frame-wrap">
+        <iframe
+          id="player-iframe"
+          class="player-iframe"
+          src=""
+          title="YouTube 影片播放器"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+      </div>
+      <div class="player-footer">
+        <span id="player-desc"></span>
+        <a id="player-yt-link" class="player-yt-link" href="#" target="_blank" rel="noopener noreferrer">
+          在 YouTube 開啟 ↗
+        </a>
+      </div>
+    </dialog>
+
+  </body>
+</html>

@@ -1,0 +1,8 @@
+{
+ "lightmap": {
+  "scaleDay": 0.8118,
+  "day": "lm_EXT_day.webp",
+  "scaleLamps": 1.1208,
+  "lamps": "lm_EXT_lamps.webp"
+ }
+}

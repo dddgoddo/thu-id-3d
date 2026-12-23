@@ -1,0 +1,15 @@
+{
+ "floors": [
+  "B1F",
+  "1F",
+  "2F",
+  "3F",
+  "EXT"
+ ],
+ "kits": [
+  "_studio",
+  "campus",
+  "real",
+  "workshop"
+ ]
+}

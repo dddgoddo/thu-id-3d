@@ -1,0 +1,24 @@
+{
+ "volume": {
+  "file": "vol_3F.png",
+  "nx": 75,
+  "nz": 57,
+  "ny": 3,
+  "floors": 4,
+  "x0": -45.0,
+  "z0": -35.0,
+  "step": 1.25,
+  "y0": -3.5,
+  "storey": 3.5,
+  "h0": 0.4,
+  "dh": 1.0,
+  "scaleDay": 3.2,
+  "scaleLamps": 4.0
+ },
+ "lightmap": {
+  "scaleDay": 0.8487,
+  "day": "lm_3F_day.webp",
+  "scaleLamps": 1.0791,
+  "lamps": "lm_3F_lamps.webp"
+ }
+}

@@ -1,0 +1,648 @@
+[
+ {
+  "name": "Mural_Stair",
+  "tris": 14,
+  "size": [
+   4.0,
+   4.6,
+   0.012
+  ],
+  "mount": "wall",
+  "mountY": 1.8
+ },
+ {
+  "name": "Alu_Partition",
+  "tris": 696,
+  "size": [
+   3.66,
+   2.7,
+   0.07
+  ],
+  "colliders": [
+   [
+    -1.83,
+    0,
+    -0.05,
+    -0.88,
+    2.7,
+    0.05
+   ],
+   [
+    0.88,
+    0,
+    -0.05,
+    1.83,
+    2.7,
+    0.05
+   ]
+  ]
+ },
+ {
+  "name": "Alu_Front",
+  "tris": 770,
+  "size": [
+   5.06,
+   2.7,
+   0.074
+  ],
+  "colliders": [
+   [
+    -2.53,
+    0,
+    -0.05,
+    1.33,
+    2.7,
+    0.05
+   ],
+   [
+    2.43,
+    0,
+    -0.05,
+    2.53,
+    2.7,
+    0.05
+   ]
+  ]
+ },
+ {
+  "name": "Shutter_Steel",
+  "tris": 364,
+  "size": [
+   4.4,
+   3.19,
+   0.324
+  ],
+  "mount": "wall",
+  "mountY": 2.72
+ },
+ {
+  "name": "Shutter_Steel_b",
+  "tris": 364,
+  "size": [
+   3.9,
+   3.19,
+   0.324
+  ],
+  "mount": "wall",
+  "mountY": 2.72,
+  "variantOf": "Shutter_Steel",
+  "variant": "b"
+ },
+ {
+  "name": "Fridge_Double",
+  "tris": 476,
+  "size": [
+   0.62,
+   1.61,
+   0.674
+  ],
+  "clearFront": 0.8,
+  "colliders": [
+   [
+    -0.31,
+    0.0,
+    -0.31,
+    0.31,
+    1.61,
+    0.337
+   ]
+  ]
+ },
+ {
+  "name": "Kitchen_Counter",
+  "tris": 1224,
+  "size": [
+   1.62,
+   2.1,
+   0.58
+  ],
+  "clearFront": 0.8,
+  "colliders": [
+   [
+    -0.81,
+    0.0,
+    -0.29,
+    0.81,
+    2.1,
+    0.29
+   ]
+  ]
+ },
+ {
+  "name": "Magazine_Rack",
+  "tris": 388,
+  "size": [
+   1.005,
+   1.833,
+   0.433
+  ],
+  "interact": {
+   "kind": "toast",
+   "label": "翻刊物",
+   "radius": 1.5
+  },
+  "colliders": [
+   [
+    -0.502,
+    0.0,
+    -0.217,
+    0.502,
+    1.833,
+    0.21
+   ]
+  ]
+ },
+ {
+  "name": "Perforated_Board",
+  "tris": 212,
+  "size": [
+   2.44,
+   1.206,
+   0.036
+  ],
+  "mount": "wall",
+  "mountY": 0.95
+ },
+ {
+  "name": "Poster_Pair",
+  "tris": 92,
+  "size": [
+   1.46,
+   0.95,
+   0.023
+  ],
+  "mount": "wall",
+  "mountY": 0.95
+ },
+ {
+  "name": "Poster_NoSmoking",
+  "tris": 14,
+  "size": [
+   0.42,
+   0.594,
+   0.005
+  ],
+  "mount": "wall",
+  "mountY": 1.3
+ },
+ {
+  "name": "Flag_Sign_WC",
+  "tris": 92,
+  "size": [
+   0.05,
+   0.4,
+   0.275
+  ],
+  "mount": "wall",
+  "mountY": 2.05
+ },
+ {
+  "name": "Flag_Sign_WC_f",
+  "tris": 92,
+  "size": [
+   0.05,
+   0.4,
+   0.275
+  ],
+  "mount": "wall",
+  "mountY": 2.05,
+  "variantOf": "Flag_Sign_WC",
+  "variant": "f"
+ },
+ {
+  "name": "Elec_Panel_Beige",
+  "tris": 438,
+  "size": [
+   0.9,
+   1.25,
+   0.212
+  ],
+  "mount": "wall",
+  "mountY": 0.8
+ },
+ {
+  "name": "Elec_Panel_Beige_s",
+  "tris": 134,
+  "size": [
+   0.5,
+   0.7,
+   0.212
+  ],
+  "mount": "wall",
+  "mountY": 0.8,
+  "variantOf": "Elec_Panel_Beige",
+  "variant": "s"
+ },
+ {
+  "name": "Table_White",
+  "tris": 264,
+  "size": [
+   1.8,
+   0.74,
+   0.9
+  ],
+  "colliders": [
+   [
+    -0.9,
+    0,
+    -0.45,
+    0.9,
+    0.74,
+    0.45
+   ]
+  ]
+ },
+ {
+  "name": "Cabinet_Glass",
+  "tris": 964,
+  "size": [
+   0.88,
+   1.8,
+   0.428
+  ],
+  "clearFront": 0.6,
+  "colliders": [
+   [
+    -0.44,
+    0.0,
+    -0.2,
+    0.44,
+    1.8,
+    0.214
+   ]
+  ]
+ },
+ {
+  "name": "Mail_Slots",
+  "tris": 800,
+  "size": [
+   1.0,
+   1.5,
+   0.406
+  ],
+  "clearFront": 0.5,
+  "colliders": [
+   [
+    -0.5,
+    0.0,
+    -0.18,
+    0.5,
+    1.5,
+    0.203
+   ]
+  ]
+ },
+ {
+  "name": "AC_Split",
+  "tris": 148,
+  "size": [
+   0.95,
+   0.3,
+   0.222
+  ],
+  "mount": "wall",
+  "mountY": 2.4
+ },
+ {
+  "name": "Ceiling_Fan_Black",
+  "tris": 552,
+  "size": [
+   1.222,
+   0.68,
+   1.059
+  ],
+  "mount": "ceiling"
+ },
+ {
+  "name": "Shredder",
+  "tris": 284,
+  "size": [
+   0.38,
+   0.553,
+   0.3
+  ],
+  "colliders": [
+   [
+    -0.19,
+    0.0,
+    -0.15,
+    0.19,
+    0.553,
+    0.15
+   ]
+  ]
+ },
+ {
+  "name": "Step_Ladder",
+  "tris": 440,
+  "size": [
+   0.462,
+   1.516,
+   0.21
+  ],
+  "colliders": [
+   [
+    -0.231,
+    0.0,
+    -0.085,
+    0.231,
+    1.516,
+    0.105
+   ]
+  ]
+ },
+ {
+  "name": "Mailbox_Trophy",
+  "tris": 1690,
+  "size": [
+   0.72,
+   1.65,
+   0.393
+  ],
+  "colliders": [
+   [
+    -0.36,
+    0,
+    -0.18,
+    0.36,
+    1.32,
+    0.18
+   ]
+  ]
+ },
+ {
+  "name": "Carton_Stack",
+  "tris": 208,
+  "size": [
+   0.635,
+   0.831,
+   0.49
+  ],
+  "colliders": [
+   [
+    -0.318,
+    0.0,
+    -0.245,
+    0.318,
+    0.831,
+    0.245
+   ]
+  ]
+ },
+ {
+  "name": "Lamp_Ball",
+  "tris": 356,
+  "size": [
+   0.128,
+   0.655,
+   0.128
+  ],
+  "mount": "ceiling"
+ },
+ {
+  "name": "Cupboard_Pantry",
+  "tris": 1408,
+  "size": [
+   0.9,
+   1.95,
+   0.484
+  ],
+  "clearFront": 0.6,
+  "colliders": [
+   [
+    -0.45,
+    0.0,
+    -0.21,
+    0.45,
+    1.95,
+    0.242
+   ]
+  ]
+ },
+ {
+  "name": "Elec_Panel_Gray",
+  "tris": 134,
+  "size": [
+   0.62,
+   0.5,
+   0.142
+  ],
+  "mount": "wall",
+  "mountY": 1.72
+ },
+ {
+  "name": "Extinguisher_Trio",
+  "tris": 1226,
+  "size": [
+   0.686,
+   0.765,
+   0.156
+  ],
+  "mount": "wall",
+  "mountY": 0.55
+ },
+ {
+  "name": "Floor_Numbers",
+  "tris": 2,
+  "size": [
+   0.62,
+   0.7,
+   0.0
+  ],
+  "mount": "wall",
+  "mountY": 1.4
+ },
+ {
+  "name": "Floor_Numbers_b",
+  "tris": 2,
+  "size": [
+   0.62,
+   0.7,
+   0.0
+  ],
+  "mount": "wall",
+  "mountY": 1.4,
+  "variantOf": "Floor_Numbers",
+  "variant": "b"
+ },
+ {
+  "name": "Backdrop_Paper",
+  "tris": 2472,
+  "size": [
+   3.394,
+   2.432,
+   2.72
+  ],
+  "colliders": [
+   [
+    -1.5,
+    0,
+    -0.72,
+    1.5,
+    2.45,
+    -0.46
+   ]
+  ]
+ },
+ {
+  "name": "Backdrop_Paper_white",
+  "tris": 2472,
+  "size": [
+   3.394,
+   2.432,
+   2.72
+  ],
+  "colliders": [
+   [
+    -1.5,
+    0,
+    -0.72,
+    1.5,
+    2.45,
+    -0.46
+   ]
+  ],
+  "variantOf": "Backdrop_Paper",
+  "variant": "white"
+ },
+ {
+  "name": "Softbox_Light",
+  "tris": 1652,
+  "size": [
+   0.822,
+   2.124,
+   0.955
+  ],
+  "colliders": [
+   [
+    -0.24,
+    0,
+    -0.24,
+    0.24,
+    1.9,
+    0.24
+   ]
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "調整燈光",
+   "radius": 1.4
+  }
+ },
+ {
+  "name": "Camera_Tripod",
+  "tris": 2520,
+  "size": [
+   0.692,
+   1.448,
+   0.794
+  ],
+  "colliders": [
+   [
+    -0.22,
+    0,
+    -0.22,
+    0.22,
+    1.5,
+    0.22
+   ]
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "看觀景窗",
+   "radius": 1.4
+  }
+ },
+ {
+  "name": "Parasol",
+  "tris": 1716,
+  "size": [
+   2.476,
+   2.595,
+   2.476
+  ],
+  "colliders": [
+   [
+    -0.03,
+    1.0,
+    -0.03,
+    0.03,
+    2.5,
+    0.03
+   ]
+  ]
+ },
+ {
+  "name": "Parasol_teal",
+  "tris": 1716,
+  "size": [
+   2.476,
+   2.595,
+   2.476
+  ],
+  "colliders": [
+   [
+    -0.03,
+    1.0,
+    -0.03,
+    0.03,
+    2.5,
+    0.03
+   ]
+  ],
+  "variantOf": "Parasol",
+  "variant": "teal"
+ },
+ {
+  "name": "Festoon_Lights",
+  "tris": 3694,
+  "size": [
+   8.4,
+   2.87,
+   0.394
+  ],
+  "colliders": [
+   [
+    -4.2,
+    0,
+    -0.2,
+    -3.8,
+    2.9,
+    0.2
+   ],
+   [
+    3.8,
+    0,
+    -0.2,
+    4.2,
+    2.9,
+    0.2
+   ]
+  ]
+ },
+ {
+  "name": "BBQ_Grill",
+  "tris": 2834,
+  "size": [
+   1.23,
+   0.953,
+   0.54
+  ],
+  "colliders": [
+   [
+    -0.62,
+    0,
+    -0.3,
+    0.62,
+    1.0,
+    0.3
+   ]
+  ],
+  "interact": {
+   "kind": "toast",
+   "label": "看烤肉架",
+   "radius": 1.5
+  },
+  "clearFront": 0.8
+ }
+]

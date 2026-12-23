@@ -1,0 +1,2191 @@
+[
+ {
+  "name": "BandSaw_Wood",
+  "tris": 10016,
+  "size": [
+   0.87,
+   1.946,
+   0.72
+  ],
+  "colliders": [
+   [
+    -0.405,
+    0,
+    -0.246,
+    0.215,
+    1.93,
+    0.154
+   ],
+   [
+    -0.105,
+    0.85,
+    -0.266,
+    0.445,
+    1.0,
+    0.334
+   ]
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "開帶鋸機",
+   "radius": 1.8
+  },
+  "clearFront": 1.0,
+  "anim": [
+   "wheel_upper",
+   "door_upper",
+   "guide",
+   "table",
+   "fence"
+  ],
+  "motion": {
+   "wheel_upper": {
+    "type": "spin",
+    "axis": "z",
+    "rpm": 600
+   },
+   "door_upper": {
+    "type": "hinge",
+    "axis": "y",
+    "range": [
+     0,
+     -110
+    ]
+   },
+   "guide": {
+    "type": "slide",
+    "axis": "y",
+    "range": [
+     -0.16,
+     0.05
+    ]
+   },
+   "table": {
+    "type": "hinge",
+    "axis": "z",
+    "range": [
+     0,
+     -30
+    ]
+   },
+   "fence": {
+    "type": "slide",
+    "axis": "x",
+    "range": [
+     -0.13,
+     0.1
+    ]
+   }
+  }
+ },
+ {
+  "name": "TableSaw_Sliding",
+  "tris": 10408,
+  "size": [
+   2.324,
+   1.497,
+   1.726
+  ],
+  "colliders": [
+   [
+    -0.263,
+    0,
+    -0.854,
+    1.147,
+    0.87,
+    0.746
+   ],
+   [
+    -1.153,
+    0.72,
+    -0.474,
+    -0.263,
+    0.95,
+    0.096
+   ]
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "開推台鋸",
+   "radius": 2.0
+  },
+  "clearFront": 1.2,
+  "anim": [
+   "fence",
+   "blade",
+   "carriage",
+   "swing_arm",
+   "guard"
+  ],
+  "motion": {
+   "fence": {
+    "type": "slide",
+    "axis": "x",
+    "range": [
+     -0.38,
+     0.46
+    ]
+   },
+   "blade": {
+    "type": "spin",
+    "axis": "x",
+    "rpm": 4000
+   },
+   "carriage": {
+    "type": "slide",
+    "axis": "z",
+    "range": [
+     -0.45,
+     0.45
+    ]
+   },
+   "swing_arm": {
+    "type": "hinge",
+    "axis": "y",
+    "range": [
+     -25,
+     25
+    ]
+   },
+   "guard": {
+    "type": "slide",
+    "axis": "y",
+    "range": [
+     0,
+     0.16
+    ]
+   }
+  }
+ },
+ {
+  "name": "BeltDiscSander",
+  "tris": 2604,
+  "size": [
+   0.592,
+   1.429,
+   0.52
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "開砂帶機",
+   "radius": 1.6
+  },
+  "clearFront": 0.9,
+  "anim": [
+   "disc_table"
+  ],
+  "motion": {
+   "disc_table": {
+    "type": "hinge",
+    "axis": "z",
+    "range": [
+     0,
+     -30
+    ]
+   }
+  },
+  "colliders": [
+   [
+    -0.296,
+    0.0,
+    -0.26,
+    0.296,
+    1.429,
+    0.26
+   ]
+  ]
+ },
+ {
+  "name": "ScrollSaw",
+  "tris": 2620,
+  "size": [
+   0.448,
+   1.104,
+   0.644
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "開線鋸",
+   "radius": 1.5
+  },
+  "clearFront": 0.8,
+  "anim": [
+   "blade",
+   "table"
+  ],
+  "motion": {
+   "blade": {
+    "type": "slide",
+    "axis": "y",
+    "range": [
+     -0.012,
+     0.012
+    ]
+   },
+   "table": {
+    "type": "hinge",
+    "axis": "z",
+    "range": [
+     0,
+     30
+    ]
+   }
+  },
+  "colliders": [
+   [
+    -0.224,
+    0.0,
+    -0.322,
+    0.224,
+    1.104,
+    0.322
+   ]
+  ]
+ },
+ {
+  "name": "DrillPress_Floor",
+  "tris": 10840,
+  "size": [
+   0.42,
+   1.609,
+   0.738
+  ],
+  "colliders": [
+   [
+    -0.22,
+    0,
+    -0.384,
+    0.2,
+    1.72,
+    0.336
+   ]
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "開鑽床",
+   "radius": 1.6
+  },
+  "clearFront": 0.9,
+  "anim": [
+   "table",
+   "lid",
+   "quill",
+   "spindle",
+   "feed_handle",
+   "guard"
+  ],
+  "motion": {
+   "table": {
+    "type": "slide",
+    "axis": "y",
+    "range": [
+     -0.38,
+     0.14
+    ]
+   },
+   "lid": {
+    "type": "hinge",
+    "axis": "x",
+    "range": [
+     0,
+     -70
+    ]
+   },
+   "quill": {
+    "type": "slide",
+    "axis": "y",
+    "range": [
+     -0.118,
+     0
+    ]
+   },
+   "spindle": {
+    "type": "spin",
+    "axis": "y",
+    "rpm": 780
+   },
+   "feed_handle": {
+    "type": "hinge",
+    "axis": "x",
+    "range": [
+     0,
+     200
+    ]
+   },
+   "guard": {
+    "type": "slide",
+    "axis": "y",
+    "range": [
+     -0.02,
+     0.06
+    ]
+   }
+  }
+ },
+ {
+  "name": "Lathe_Metal",
+  "tris": 11564,
+  "size": [
+   1.918,
+   1.526,
+   0.576
+  ],
+  "colliders": [
+   [
+    -0.961,
+    0,
+    -0.335,
+    0.979,
+    1.32,
+    0.365
+   ]
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "開車床",
+   "radius": 2.0
+  },
+  "clearFront": 1.0,
+  "anim": [
+   "chuck",
+   "chuck_guard",
+   "carriage",
+   "tailstock"
+  ],
+  "motion": {
+   "chuck": {
+    "type": "spin",
+    "axis": "x",
+    "rpm": 360
+   },
+   "chuck_guard": {
+    "type": "hinge",
+    "axis": "x",
+    "range": [
+     0,
+     -75
+    ]
+   },
+   "carriage": {
+    "type": "slide",
+    "axis": "x",
+    "range": [
+     -0.16,
+     0.36
+    ]
+   },
+   "tailstock": {
+    "type": "slide",
+    "axis": "x",
+    "range": [
+     -0.2,
+     0.14
+    ]
+   }
+  }
+ },
+ {
+  "name": "Mill_Vertical",
+  "tris": 11820,
+  "size": [
+   1.382,
+   2.122,
+   1.13
+  ],
+  "colliders": [
+   [
+    -0.32,
+    0,
+    -0.475,
+    0.32,
+    2.13,
+    0.525
+   ],
+   [
+    -0.7,
+    0.62,
+    0.095,
+    0.7,
+    1.0,
+    0.565
+   ]
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "開銑床",
+   "radius": 2.0
+  },
+  "clearFront": 1.0,
+  "anim": [
+   "knee",
+   "saddle",
+   "table",
+   "quill",
+   "spindle",
+   "quill_handle"
+  ],
+  "motion": {
+   "knee": {
+    "type": "slide",
+    "axis": "y",
+    "range": [
+     -0.26,
+     0.08
+    ]
+   },
+   "saddle": {
+    "type": "slide",
+    "axis": "z",
+    "range": [
+     -0.08,
+     0.1
+    ]
+   },
+   "table": {
+    "type": "slide",
+    "axis": "x",
+    "range": [
+     -0.3,
+     0.3
+    ]
+   },
+   "quill": {
+    "type": "slide",
+    "axis": "y",
+    "range": [
+     -0.12,
+     0
+    ]
+   },
+   "spindle": {
+    "type": "spin",
+    "axis": "y",
+    "rpm": 1200
+   },
+   "quill_handle": {
+    "type": "hinge",
+    "axis": "x",
+    "range": [
+     0,
+     150
+    ]
+   }
+  }
+ },
+ {
+  "name": "Grinder_Bench",
+  "tris": 2714,
+  "size": [
+   0.458,
+   1.17,
+   0.372
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "開砂輪機",
+   "radius": 1.5
+  },
+  "clearFront": 0.8,
+  "anim": [
+   "wheel_L",
+   "wheel_R"
+  ],
+  "motion": {
+   "wheel_L": {
+    "type": "spin",
+    "axis": "x",
+    "rpm": 3450
+   },
+   "wheel_R": {
+    "type": "spin",
+    "axis": "x",
+    "rpm": 3450
+   }
+  },
+  "colliders": [
+   [
+    -0.229,
+    0.0,
+    -0.186,
+    0.229,
+    1.17,
+    0.186
+   ]
+  ]
+ },
+ {
+  "name": "Welder_Tig",
+  "tris": 2994,
+  "size": [
+   0.512,
+   1.212,
+   0.92
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "開焊機",
+   "radius": 1.6
+  },
+  "clearFront": 0.9,
+  "colliders": [
+   [
+    -0.256,
+    0.0,
+    -0.46,
+    0.256,
+    1.212,
+    0.46
+   ]
+  ]
+ },
+ {
+  "name": "Compressor_Tank",
+  "tris": 2976,
+  "size": [
+   1.072,
+   0.776,
+   0.46
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "開空壓機",
+   "radius": 1.6
+  },
+  "clearFront": 0.6,
+  "colliders": [
+   [
+    -0.536,
+    0.0,
+    -0.23,
+    0.536,
+    0.776,
+    0.23
+   ]
+  ]
+ },
+ {
+  "name": "DustCollector",
+  "tris": 2954,
+  "size": [
+   1.22,
+   2.054,
+   0.612
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "開集塵機",
+   "radius": 1.7
+  },
+  "clearFront": 0.7,
+  "colliders": [
+   [
+    -0.61,
+    0.0,
+    -0.306,
+    0.61,
+    2.054,
+    0.306
+   ]
+  ]
+ },
+ {
+  "name": "SafetyLocker",
+  "tris": 2300,
+  "size": [
+   0.6,
+   0.8,
+   0.245
+  ],
+  "interact": {
+   "kind": "toggle",
+   "label": "拿護目鏡",
+   "radius": 1.3
+  },
+  "mountY": 1.0,
+  "mount": "wall",
+  "anim": [
+   "door"
+  ],
+  "motion": {
+   "door": {
+    "type": "hinge",
+    "axis": "y",
+    "range": [
+     0,
+     -110
+    ]
+   }
+  },
+  "colliders": [
+   [
+    -0.3,
+    0.0,
+    -0.0,
+    0.3,
+    0.8,
+    0.245
+   ]
+  ]
+ },
+ {
+  "name": "FireExtinguisher",
+  "tris": 780,
+  "size": [
+   0.24,
+   0.512,
+   0.24
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "看滅火器",
+   "radius": 1.2
+  },
+  "colliders": [
+   [
+    -0.12,
+    0.0,
+    -0.12,
+    0.12,
+    0.512,
+    0.12
+   ]
+  ]
+ },
+ {
+  "name": "FirstAid_Box",
+  "tris": 544,
+  "size": [
+   0.412,
+   0.341,
+   0.142
+  ],
+  "interact": {
+   "kind": "toggle",
+   "label": "開急救箱",
+   "radius": 1.2
+  },
+  "mountY": 1.2,
+  "mount": "wall",
+  "anim": [
+   "door"
+  ],
+  "motion": {
+   "door": {
+    "type": "hinge",
+    "axis": "y",
+    "range": [
+     0,
+     -115
+    ]
+   }
+  },
+  "colliders": [
+   [
+    -0.206,
+    0.0,
+    -0.0,
+    0.206,
+    0.341,
+    0.142
+   ]
+  ]
+ },
+ {
+  "name": "Sink_Workshop",
+  "tris": 2694,
+  "size": [
+   1.2,
+   1.09,
+   0.6
+  ],
+  "interact": {
+   "kind": "toggle",
+   "label": "開水",
+   "radius": 1.4
+  },
+  "clearFront": 0.7,
+  "anim": [
+   "tap_L",
+   "tap_R"
+  ],
+  "motion": {
+   "tap_L": {
+    "type": "hinge",
+    "axis": "z",
+    "range": [
+     0,
+     60
+    ]
+   },
+   "tap_R": {
+    "type": "hinge",
+    "axis": "z",
+    "range": [
+     0,
+     60
+    ]
+   }
+  },
+  "colliders": [
+   [
+    -0.6,
+    0.0,
+    -0.3,
+    0.6,
+    1.09,
+    0.3
+   ]
+  ]
+ },
+ {
+  "name": "Broom_Set",
+  "tris": 972,
+  "size": [
+   0.688,
+   1.485,
+   0.314
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "掃地",
+   "radius": 1.2
+  },
+  "colliders": [
+   [
+    -0.344,
+    0.0,
+    -0.157,
+    0.344,
+    1.485,
+    0.157
+   ]
+  ]
+ },
+ {
+  "name": "TrashBin_Wood",
+  "tris": 1744,
+  "size": [
+   0.618,
+   0.868,
+   0.43
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "丟木屑",
+   "radius": 1.2
+  },
+  "colliders": [
+   [
+    -0.309,
+    0.0,
+    -0.215,
+    0.309,
+    0.868,
+    0.215
+   ]
+  ]
+ },
+ {
+  "name": "Extension_Reel",
+  "tris": 788,
+  "size": [
+   0.3,
+   0.343,
+   0.306
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "插電",
+   "radius": 1.1
+  },
+  "anim": [
+   "drum"
+  ],
+  "motion": {
+   "drum": {
+    "type": "spin",
+    "axis": "x",
+    "rpm": 30
+   }
+  },
+  "colliders": [
+   [
+    -0.15,
+    0.0,
+    -0.153,
+    0.15,
+    0.343,
+    0.153
+   ]
+  ]
+ },
+ {
+  "name": "Vise_Bench",
+  "tris": 482,
+  "size": [
+   0.19,
+   0.145,
+   0.296
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "轉虎鉗",
+   "radius": 1.2
+  },
+  "anim": [
+   "jaw"
+  ],
+  "motion": {
+   "jaw": {
+    "type": "slide",
+    "axis": "z",
+    "range": [
+     -0.028,
+     0.05
+    ]
+   }
+  },
+  "colliders": [
+   [
+    -0.095,
+    0.0,
+    -0.148,
+    0.095,
+    0.145,
+    0.148
+   ]
+  ]
+ },
+ {
+  "name": "Workbench_Wood",
+  "tris": 2026,
+  "size": [
+   1.866,
+   0.963,
+   0.934
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "用木工桌",
+   "radius": 1.8
+  },
+  "clearFront": 0.8,
+  "anim": [
+   "vise_jaw"
+  ],
+  "motion": {
+   "vise_jaw": {
+    "type": "slide",
+    "axis": "z",
+    "range": [
+     -0.02,
+     0.1
+    ]
+   }
+  },
+  "colliders": [
+   [
+    -0.933,
+    0.0,
+    -0.467,
+    0.933,
+    0.963,
+    0.467
+   ]
+  ]
+ },
+ {
+  "name": "Workbench_Steel",
+  "tris": 2228,
+  "size": [
+   1.5,
+   0.995,
+   0.82
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "用鐵工桌",
+   "radius": 1.7
+  },
+  "clearFront": 0.8,
+  "anim": [
+   "jaw"
+  ],
+  "motion": {
+   "jaw": {
+    "type": "slide",
+    "axis": "z",
+    "range": [
+     -0.028,
+     0.05
+    ]
+   }
+  },
+  "colliders": [
+   [
+    -0.75,
+    0.0,
+    -0.41,
+    0.75,
+    0.995,
+    0.41
+   ]
+  ]
+ },
+ {
+  "name": "ToolWall_Pegboard",
+  "tris": 2972,
+  "size": [
+   1.822,
+   1.201,
+   0.125
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "拿工具",
+   "radius": 1.6
+  },
+  "clearFront": 0.8,
+  "mountY": 0.9,
+  "mount": "wall",
+  "colliders": [
+   [
+    -0.911,
+    -0.001,
+    -0.0,
+    0.911,
+    1.201,
+    0.125
+   ]
+  ]
+ },
+ {
+  "name": "ToolCart_Red",
+  "tris": 2548,
+  "size": [
+   0.762,
+   1.093,
+   0.482
+  ],
+  "interact": {
+   "kind": "toggle",
+   "label": "拉抽屜",
+   "radius": 1.3
+  },
+  "clearFront": 0.7,
+  "anim": [
+   "drawer"
+  ],
+  "motion": {
+   "drawer": {
+    "type": "slide",
+    "axis": "z",
+    "range": [
+     0,
+     0.26
+    ]
+   }
+  },
+  "colliders": [
+   [
+    -0.381,
+    0.0,
+    -0.241,
+    0.381,
+    1.093,
+    0.241
+   ]
+  ]
+ },
+ {
+  "name": "LumberRack",
+  "tris": 2970,
+  "size": [
+   2.028,
+   1.9,
+   0.546
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "拿木料",
+   "radius": 1.8
+  },
+  "colliders": [
+   [
+    -1.014,
+    0.0,
+    -0.273,
+    1.014,
+    1.9,
+    0.273
+   ]
+  ]
+ },
+ {
+  "name": "SheetRack",
+  "tris": 1516,
+  "size": [
+   1.3,
+   1.267,
+   0.666
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "拿板材",
+   "radius": 1.7
+  },
+  "colliders": [
+   [
+    -0.65,
+    0.0,
+    -0.333,
+    0.65,
+    1.267,
+    0.333
+   ]
+  ]
+ },
+ {
+  "name": "MetalStock_Rack",
+  "tris": 1718,
+  "size": [
+   0.9,
+   1.787,
+   0.54
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "拿金屬料",
+   "radius": 1.6
+  },
+  "colliders": [
+   [
+    -0.45,
+    0.0,
+    -0.27,
+    0.45,
+    1.787,
+    0.27
+   ]
+  ]
+ },
+ {
+  "name": "Clamp_Rack",
+  "tris": 2740,
+  "size": [
+   1.2,
+   1.0,
+   0.094
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "拿夾具",
+   "radius": 1.5
+  },
+  "mountY": 0.8,
+  "mount": "wall",
+  "colliders": [
+   [
+    -0.6,
+    0.0,
+    -0.0,
+    0.6,
+    1.0,
+    0.094
+   ]
+  ]
+ },
+ {
+  "name": "Printer3D_FDM",
+  "tris": 5466,
+  "size": [
+   0.54,
+   0.703,
+   0.518
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "看列印進度",
+   "radius": 1.4
+  },
+  "clearFront": 0.6,
+  "anim": [
+   "bed",
+   "gantry",
+   "head",
+   "spool"
+  ],
+  "motion": {
+   "bed": {
+    "type": "slide",
+    "axis": "z",
+    "range": [
+     -0.09,
+     0.09
+    ]
+   },
+   "gantry": {
+    "type": "slide",
+    "axis": "y",
+    "range": [
+     -0.02,
+     0.1
+    ]
+   },
+   "head": {
+    "type": "slide",
+    "axis": "x",
+    "range": [
+     -0.06,
+     0.06
+    ]
+   },
+   "spool": {
+    "type": "spin",
+    "axis": "x",
+    "rpm": 2
+   }
+  },
+  "colliders": [
+   [
+    -0.27,
+    -0.003,
+    -0.259,
+    0.27,
+    0.703,
+    0.259
+   ]
+  ]
+ },
+ {
+  "name": "Printer3D_Enclosed",
+  "tris": 6688,
+  "size": [
+   0.398,
+   0.666,
+   0.446
+  ],
+  "interact": {
+   "kind": "toggle",
+   "label": "開印表機門",
+   "radius": 1.4
+  },
+  "clearFront": 0.7,
+  "anim": [
+   "bed",
+   "gantry",
+   "head",
+   "door",
+   "ams_lid"
+  ],
+  "motion": {
+   "bed": {
+    "type": "slide",
+    "axis": "y",
+    "range": [
+     -0.1,
+     0.0
+    ]
+   },
+   "gantry": {
+    "type": "slide",
+    "axis": "z",
+    "range": [
+     -0.09,
+     0.09
+    ]
+   },
+   "head": {
+    "type": "slide",
+    "axis": "x",
+    "range": [
+     -0.1,
+     0.1
+    ]
+   },
+   "door": {
+    "type": "hinge",
+    "axis": "y",
+    "range": [
+     0,
+     -115
+    ]
+   },
+   "ams_lid": {
+    "type": "hinge",
+    "axis": "x",
+    "range": [
+     0,
+     -70
+    ]
+   }
+  },
+  "colliders": [
+   [
+    -0.199,
+    0.0,
+    -0.223,
+    0.199,
+    0.666,
+    0.223
+   ]
+  ]
+ },
+ {
+  "name": "Printer3D_Resin",
+  "tris": 2380,
+  "size": [
+   0.282,
+   0.534,
+   0.286
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "看列印進度",
+   "radius": 1.3
+  },
+  "clearFront": 0.6,
+  "anim": [
+   "plate",
+   "cover"
+  ],
+  "motion": {
+   "plate": {
+    "type": "slide",
+    "axis": "y",
+    "range": [
+     -0.13,
+     0.06
+    ]
+   },
+   "cover": {
+    "type": "slide",
+    "axis": "y",
+    "range": [
+     0,
+     0.38
+    ]
+   }
+  },
+  "colliders": [
+   [
+    -0.141,
+    0.0,
+    -0.143,
+    0.141,
+    0.534,
+    0.143
+   ]
+  ]
+ },
+ {
+  "name": "LaserCutter",
+  "tris": 7498,
+  "size": [
+   1.36,
+   1.18,
+   1.14
+  ],
+  "colliders": [
+   [
+    -0.69,
+    0,
+    -0.409,
+    0.69,
+    1.02,
+    0.551
+   ]
+  ],
+  "interact": {
+   "kind": "toggle",
+   "label": "開上蓋",
+   "radius": 1.8
+  },
+  "clearFront": 1.1,
+  "anim": [
+   "gantry",
+   "head",
+   "lid"
+  ],
+  "motion": {
+   "gantry": {
+    "type": "slide",
+    "axis": "z",
+    "range": [
+     -0.22,
+     0.3
+    ]
+   },
+   "head": {
+    "type": "slide",
+    "axis": "x",
+    "range": [
+     -0.44,
+     0.22
+    ]
+   },
+   "lid": {
+    "type": "hinge",
+    "axis": "x",
+    "range": [
+     0,
+     -62
+    ]
+   }
+  }
+ },
+ {
+  "name": "CNC_Router",
+  "tris": 11906,
+  "size": [
+   2.188,
+   1.74,
+   1.858
+  ],
+  "colliders": [
+   [
+    -1.116,
+    0,
+    -0.936,
+    0.604,
+    0.95,
+    0.904
+   ],
+   [
+    -1.116,
+    0.9,
+    -0.366,
+    0.604,
+    1.75,
+    0.034
+   ],
+   [
+    0.664,
+    0,
+    0.184,
+    1.104,
+    1.55,
+    0.604
+   ]
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "啟動雕刻機",
+   "radius": 2.2
+  },
+  "clearFront": 1.0,
+  "anim": [
+   "gantry",
+   "head",
+   "spindle"
+  ],
+  "motion": {
+   "gantry": {
+    "type": "slide",
+    "axis": "z",
+    "range": [
+     -0.25,
+     0.25
+    ]
+   },
+   "head": {
+    "type": "slide",
+    "axis": "x",
+    "range": [
+     -0.22,
+     0.25
+    ]
+   },
+   "spindle": {
+    "type": "slide",
+    "axis": "y",
+    "range": [
+     -0.03,
+     0.1
+    ]
+   }
+  }
+ },
+ {
+  "name": "Filament_Shelf",
+  "tris": 2994,
+  "size": [
+   0.9,
+   1.5,
+   0.322
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "拿線材",
+   "radius": 1.4
+  },
+  "colliders": [
+   [
+    -0.45,
+    0.0,
+    -0.161,
+    0.45,
+    1.5,
+    0.161
+   ]
+  ]
+ },
+ {
+  "name": "UV_Cure",
+  "tris": 596,
+  "size": [
+   0.216,
+   0.329,
+   0.224
+  ],
+  "interact": {
+   "kind": "toggle",
+   "label": "開固化箱",
+   "radius": 1.2
+  },
+  "anim": [
+   "turntable",
+   "cover"
+  ],
+  "motion": {
+   "turntable": {
+    "type": "spin",
+    "axis": "y",
+    "rpm": 6
+   },
+   "cover": {
+    "type": "hinge",
+    "axis": "x",
+    "range": [
+     0,
+     -80
+    ]
+   }
+  },
+  "colliders": [
+   [
+    -0.108,
+    0.0,
+    -0.112,
+    0.108,
+    0.329,
+    0.112
+   ]
+  ]
+ },
+ {
+  "name": "VacuumFormer",
+  "tris": 2920,
+  "size": [
+   0.72,
+   1.213,
+   1.07
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "開加熱",
+   "radius": 1.6
+  },
+  "clearFront": 0.9,
+  "anim": [
+   "frame",
+   "heater"
+  ],
+  "motion": {
+   "frame": {
+    "type": "hinge",
+    "axis": "x",
+    "range": [
+     0,
+     -40
+    ]
+   },
+   "heater": {
+    "type": "slide",
+    "axis": "z",
+    "range": [
+     0,
+     0.37
+    ]
+   }
+  },
+  "colliders": [
+   [
+    -0.36,
+    0.0,
+    -0.535,
+    0.36,
+    1.213,
+    0.535
+   ]
+  ]
+ },
+ {
+  "name": "HotWire_Foam",
+  "tris": 2294,
+  "size": [
+   0.6,
+   0.508,
+   0.49
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "開熱線",
+   "radius": 1.3
+  },
+  "clearFront": 0.6,
+  "anim": [
+   "fence"
+  ],
+  "motion": {
+   "fence": {
+    "type": "slide",
+    "axis": "x",
+    "range": [
+     -0.06,
+     0.1
+    ]
+   }
+  },
+  "colliders": [
+   [
+    -0.3,
+    0.0,
+    -0.245,
+    0.3,
+    0.508,
+    0.245
+   ]
+  ]
+ },
+ {
+  "name": "SprayBooth",
+  "tris": 9872,
+  "size": [
+   1.672,
+   2.94,
+   1.03
+  ],
+  "colliders": [
+   [
+    -0.836,
+    0,
+    -0.535,
+    0.764,
+    0.8,
+    0.485
+   ],
+   [
+    -0.836,
+    0.8,
+    -0.535,
+    0.764,
+    2.05,
+    -0.065
+   ],
+   [
+    -0.836,
+    0.8,
+    -0.065,
+    -0.756,
+    2.05,
+    0.485
+   ],
+   [
+    0.684,
+    0.8,
+    -0.065,
+    0.764,
+    2.05,
+    0.485
+   ]
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "開排風",
+   "radius": 1.8
+  },
+  "clearFront": 1.2,
+  "anim": [
+   "turntable"
+  ],
+  "motion": {
+   "turntable": {
+    "type": "spin",
+    "axis": "y",
+    "rpm": 12
+   }
+  }
+ },
+ {
+  "name": "PaintShelf",
+  "tris": 2646,
+  "size": [
+   0.902,
+   1.502,
+   0.27
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "選噴漆",
+   "radius": 1.4
+  },
+  "colliders": [
+   [
+    -0.451,
+    0.0,
+    -0.135,
+    0.451,
+    1.502,
+    0.135
+   ]
+  ]
+ },
+ {
+  "name": "FoamBlocks_PU",
+  "tris": 584,
+  "size": [
+   0.846,
+   0.481,
+   0.556
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "拿泡棉",
+   "radius": 1.4
+  },
+  "colliders": [
+   [
+    -0.423,
+    -0.001,
+    -0.278,
+    0.423,
+    0.481,
+    0.278
+   ]
+  ]
+ },
+ {
+  "name": "CuttingMat_Set",
+  "tris": 542,
+  "size": [
+   0.6,
+   0.022,
+   0.42
+  ],
+  "colliders": [
+   [
+    -0.3,
+    0.0,
+    -0.21,
+    0.3,
+    0.022,
+    0.21
+   ]
+  ]
+ },
+ {
+  "name": "ClayTable",
+  "tris": 2048,
+  "size": [
+   1.4,
+   1.117,
+   0.75
+  ],
+  "interact": {
+   "kind": "use",
+   "label": "刮油土",
+   "radius": 1.6
+  },
+  "clearFront": 0.9,
+  "colliders": [
+   [
+    -0.7,
+    0.0,
+    -0.375,
+    0.7,
+    1.117,
+    0.375
+   ]
+  ]
+ },
+ {
+  "name": "Stool_Workshop",
+  "tris": 718,
+  "size": [
+   0.344,
+   0.599,
+   0.344
+  ],
+  "interact": {
+   "kind": "sit",
+   "label": "坐下",
+   "radius": 1.5,
+   "seat": [
+    0,
+    0.6,
+    0
+   ]
+  },
+  "colliders": [
+   [
+    -0.172,
+    0.0,
+    -0.172,
+    0.172,
+    0.599,
+    0.172
+   ]
+  ]
+ },
+ {
+  "name": "Model_Chair",
+  "tris": 460,
+  "size": [
+   0.112,
+   0.174,
+   0.124
+  ],
+  "variants": {
+   "foam": "Model_Chair_foam",
+   "primer": "Model_Chair_primer",
+   "painted": "Model_Chair"
+  },
+  "stage": "painted",
+  "colliders": [
+   [
+    -0.056,
+    -0.001,
+    -0.062,
+    0.056,
+    0.174,
+    0.062
+   ]
+  ]
+ },
+ {
+  "name": "Model_Chair_primer",
+  "tris": 369,
+  "size": [
+   0.112,
+   0.174,
+   0.124
+  ],
+  "variants": {
+   "foam": "Model_Chair_foam",
+   "primer": "Model_Chair_primer",
+   "painted": "Model_Chair"
+  },
+  "stage": "primer",
+  "colliders": [
+   [
+    -0.056,
+    -0.001,
+    -0.062,
+    0.056,
+    0.174,
+    0.062
+   ]
+  ]
+ },
+ {
+  "name": "Model_Chair_foam",
+  "tris": 198,
+  "size": [
+   0.112,
+   0.173,
+   0.124
+  ],
+  "variants": {
+   "foam": "Model_Chair_foam",
+   "primer": "Model_Chair_primer",
+   "painted": "Model_Chair"
+  },
+  "stage": "foam",
+  "colliders": [
+   [
+    -0.056,
+    -0.002,
+    -0.062,
+    0.056,
+    0.173,
+    0.062
+   ]
+  ]
+ },
+ {
+  "name": "Model_Lamp",
+  "tris": 794,
+  "size": [
+   0.166,
+   0.249,
+   0.192
+  ],
+  "variants": {
+   "foam": "Model_Lamp_foam",
+   "primer": "Model_Lamp_primer",
+   "painted": "Model_Lamp"
+  },
+  "stage": "painted",
+  "colliders": [
+   [
+    -0.083,
+    0.0,
+    -0.096,
+    0.083,
+    0.249,
+    0.096
+   ]
+  ]
+ },
+ {
+  "name": "Model_Lamp_primer",
+  "tris": 644,
+  "size": [
+   0.128,
+   0.249,
+   0.16
+  ],
+  "variants": {
+   "foam": "Model_Lamp_foam",
+   "primer": "Model_Lamp_primer",
+   "painted": "Model_Lamp"
+  },
+  "stage": "primer",
+  "colliders": [
+   [
+    -0.064,
+    0.0,
+    -0.08,
+    0.064,
+    0.249,
+    0.08
+   ]
+  ]
+ },
+ {
+  "name": "Model_Lamp_foam",
+  "tris": 136,
+  "size": [
+   0.128,
+   0.242,
+   0.16
+  ],
+  "variants": {
+   "foam": "Model_Lamp_foam",
+   "primer": "Model_Lamp_primer",
+   "painted": "Model_Lamp"
+  },
+  "stage": "foam",
+  "colliders": [
+   [
+    -0.064,
+    0.0,
+    -0.08,
+    0.064,
+    0.242,
+    0.08
+   ]
+  ]
+ },
+ {
+  "name": "Model_Car",
+  "tris": 792,
+  "size": [
+   0.384,
+   0.148,
+   0.178
+  ],
+  "variants": {
+   "foam": "Model_Car_foam",
+   "primer": "Model_Car_primer",
+   "painted": "Model_Car"
+  },
+  "stage": "painted",
+  "colliders": [
+   [
+    -0.192,
+    0.002,
+    -0.089,
+    0.192,
+    0.148,
+    0.089
+   ]
+  ]
+ },
+ {
+  "name": "Model_Car_primer",
+  "tris": 798,
+  "size": [
+   0.38,
+   0.148,
+   0.178
+  ],
+  "variants": {
+   "foam": "Model_Car_foam",
+   "primer": "Model_Car_primer",
+   "painted": "Model_Car"
+  },
+  "stage": "primer",
+  "colliders": [
+   [
+    -0.19,
+    0.002,
+    -0.089,
+    0.19,
+    0.148,
+    0.089
+   ]
+  ]
+ },
+ {
+  "name": "Model_Car_foam",
+  "tris": 356,
+  "size": [
+   0.38,
+   0.145,
+   0.174
+  ],
+  "variants": {
+   "foam": "Model_Car_foam",
+   "primer": "Model_Car_primer",
+   "painted": "Model_Car"
+  },
+  "stage": "foam",
+  "colliders": [
+   [
+    -0.19,
+    0.0,
+    -0.087,
+    0.19,
+    0.145,
+    0.087
+   ]
+  ]
+ },
+ {
+  "name": "Model_Kettle",
+  "tris": 688,
+  "size": [
+   0.18,
+   0.206,
+   0.292
+  ],
+  "variants": {
+   "foam": "Model_Kettle_foam",
+   "primer": "Model_Kettle_primer",
+   "painted": "Model_Kettle"
+  },
+  "stage": "painted",
+  "colliders": [
+   [
+    -0.09,
+    0.0,
+    -0.146,
+    0.09,
+    0.206,
+    0.146
+   ]
+  ]
+ },
+ {
+  "name": "Model_Kettle_primer",
+  "tris": 669,
+  "size": [
+   0.164,
+   0.206,
+   0.292
+  ],
+  "variants": {
+   "foam": "Model_Kettle_foam",
+   "primer": "Model_Kettle_primer",
+   "painted": "Model_Kettle"
+  },
+  "stage": "primer",
+  "colliders": [
+   [
+    -0.082,
+    0.0,
+    -0.146,
+    0.082,
+    0.206,
+    0.146
+   ]
+  ]
+ },
+ {
+  "name": "Model_Kettle_foam",
+  "tris": 310,
+  "size": [
+   0.172,
+   0.198,
+   0.28
+  ],
+  "variants": {
+   "foam": "Model_Kettle_foam",
+   "primer": "Model_Kettle_primer",
+   "painted": "Model_Kettle"
+  },
+  "stage": "foam",
+  "colliders": [
+   [
+    -0.086,
+    0.0,
+    -0.14,
+    0.086,
+    0.198,
+    0.14
+   ]
+  ]
+ },
+ {
+  "name": "Model_Shoe",
+  "tris": 708,
+  "size": [
+   0.086,
+   0.112,
+   0.28
+  ],
+  "variants": {
+   "foam": "Model_Shoe_foam",
+   "primer": "Model_Shoe_primer",
+   "painted": "Model_Shoe"
+  },
+  "stage": "painted",
+  "colliders": [
+   [
+    -0.043,
+    0.0,
+    -0.14,
+    0.043,
+    0.112,
+    0.14
+   ]
+  ]
+ },
+ {
+  "name": "Model_Shoe_primer",
+  "tris": 694,
+  "size": [
+   0.086,
+   0.112,
+   0.28
+  ],
+  "variants": {
+   "foam": "Model_Shoe_foam",
+   "primer": "Model_Shoe_primer",
+   "painted": "Model_Shoe"
+  },
+  "stage": "primer",
+  "colliders": [
+   [
+    -0.043,
+    0.0,
+    -0.14,
+    0.043,
+    0.112,
+    0.14
+   ]
+  ]
+ },
+ {
+  "name": "Model_Shoe_foam",
+  "tris": 240,
+  "size": [
+   0.078,
+   0.112,
+   0.27
+  ],
+  "variants": {
+   "foam": "Model_Shoe_foam",
+   "primer": "Model_Shoe_primer",
+   "painted": "Model_Shoe"
+  },
+  "stage": "foam",
+  "colliders": [
+   [
+    -0.039,
+    0.0,
+    -0.135,
+    0.039,
+    0.112,
+    0.135
+   ]
+  ]
+ },
+ {
+  "name": "Model_Handheld",
+  "tris": 766,
+  "size": [
+   0.086,
+   0.191,
+   0.142
+  ],
+  "variants": {
+   "foam": "Model_Handheld_foam",
+   "primer": "Model_Handheld_primer",
+   "painted": "Model_Handheld"
+  },
+  "stage": "painted",
+  "colliders": [
+   [
+    -0.043,
+    0.0,
+    -0.071,
+    0.043,
+    0.191,
+    0.071
+   ]
+  ]
+ },
+ {
+  "name": "Model_Handheld_primer",
+  "tris": 655,
+  "size": [
+   0.086,
+   0.191,
+   0.14
+  ],
+  "variants": {
+   "foam": "Model_Handheld_foam",
+   "primer": "Model_Handheld_primer",
+   "painted": "Model_Handheld"
+  },
+  "stage": "primer",
+  "colliders": [
+   [
+    -0.043,
+    0.0,
+    -0.07,
+    0.043,
+    0.191,
+    0.07
+   ]
+  ]
+ },
+ {
+  "name": "Model_Handheld_foam",
+  "tris": 206,
+  "size": [
+   0.086,
+   0.191,
+   0.134
+  ],
+  "variants": {
+   "foam": "Model_Handheld_foam",
+   "primer": "Model_Handheld_primer",
+   "painted": "Model_Handheld"
+  },
+  "stage": "foam",
+  "colliders": [
+   [
+    -0.043,
+    0.0,
+    -0.067,
+    0.043,
+    0.191,
+    0.067
+   ]
+  ]
+ }
+]

@@ -1,0 +1,46 @@
+{
+ "cols": 4,
+ "rows": 2,
+ "trees": [
+  {
+   "name": "Tree_Banyan",
+   "size": 8.191,
+   "h": 5.651
+  },
+  {
+   "name": "Tree_Banyan_b",
+   "size": 9.122,
+   "h": 5.691
+  },
+  {
+   "name": "Tree_Flame",
+   "size": 9.668,
+   "h": 5.376
+  },
+  {
+   "name": "Tree_Flame_b",
+   "size": 9.465,
+   "h": 5.388
+  },
+  {
+   "name": "Tree_Pine",
+   "size": 7.524,
+   "h": 7.376
+  },
+  {
+   "name": "Tree_Pine_b",
+   "size": 6.565,
+   "h": 6.436
+  },
+  {
+   "name": "Shrub_Round",
+   "size": 1.263,
+   "h": 0.934
+  },
+  {
+   "name": "Shrub_Round_white",
+   "size": 1.278,
+   "h": 0.943
+  }
+ ]
+}
